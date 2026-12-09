@@ -32,7 +32,7 @@
 		"@dprint/toml": "0.11.3",
 		"cspell": "10.7.0",
 		"dprint": "0.66.2",
-		"dprint-plugin-malva": "0.16.1",
+		"dprint-plugin-malva": "0.16.2",
 		"dprint-plugin-yaml": "0.6.0",
 		"knip": "6.53.0",
 		"typescript": "7.0.2",
