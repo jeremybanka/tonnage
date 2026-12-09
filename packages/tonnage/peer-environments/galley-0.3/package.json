@@ -1,0 +1,13 @@
+{
+	"name": "tonnage-galley-0.3-contracts",
+	"version": "0.0.0",
+	"private": true,
+	"type": "module",
+	"dependencies": {
+		"galley.md": "0.3.1"
+	},
+	"devDependencies": {
+		"@types/node": "26.6.11",
+		"typescript": "7.0.2"
+	}
+}

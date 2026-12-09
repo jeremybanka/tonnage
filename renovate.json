@@ -28,9 +28,9 @@
 			"matchPackageNames": ["dprint", "@dprint/*", "/^dprint-plugin-/"]
 		},
 		{
-			"description": "Keep the current consumer environment reproducible with exact dependency pins",
+			"description": "Keep consumer environments reproducible with exact dependency pins",
 			"matchFileNames": [
-				"packages/tonnage/peer-environments/galley-current/**"
+				"packages/tonnage/peer-environments/galley-*/**"
 			],
 			"rangeStrategy": "pin"
 		},
@@ -38,6 +38,14 @@
 			"description": "Update the current Galley representative within tonnage's declared peer support",
 			"matchFileNames": [
 				"packages/tonnage/peer-environments/galley-current/**"
+			],
+			"matchPackageNames": ["galley.md"],
+			"allowedVersions": "^0.4.0"
+		},
+		{
+			"description": "Keep the Galley 0.3 representative within its supported range",
+			"matchFileNames": [
+				"packages/tonnage/peer-environments/galley-0.3/**"
 			],
 			"matchPackageNames": ["galley.md"],
 			"allowedVersions": "^0.3.0"

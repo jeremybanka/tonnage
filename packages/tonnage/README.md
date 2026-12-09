@@ -9,10 +9,10 @@ stale reports in CI.
 
 ## Install
 
-Install tonnage and its required Galley 0.3 peer:
+Tonnage requires Galley 0.3 or 0.4 as a peer dependency.
 
 ```sh
-pnpm add -D tonnage 'galley.md@^0.3.0'
+pnpm add -D tonnage 'galley.md@^0.4.0'
 ```
 
 ## Use
@@ -68,7 +68,6 @@ const config: TonnageConfig = defineConfig({
 
 export default config
 // @exhibit-region end config
-
 ```
 
 Import it explicitly in your document:
@@ -112,7 +111,6 @@ exports are tree-shaken. Keep server and client recipes separate.
 export { atom } from "my-package"
 export { useO } from "my-package/react"
 // @exhibit-region end recipe
-
 ```
 
 The public API consists of `Tonnage`, `defineConfig`, and the `TonnageProps`,
