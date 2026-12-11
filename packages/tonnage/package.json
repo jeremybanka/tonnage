@@ -39,7 +39,7 @@
 	},
 	"devDependencies": {
 		"@breakage/changesets": "0.1.0",
-		"@types/node": "26.6.11",
+		"@types/node": "26.6.12",
 		"breakage": "0.10.3",
 		"galley.md": "0.4.0",
 		"typescript": "7.1.0-dev.20261202.1"
