@@ -1,5 +1,11 @@
 # tonnage
 
+## 0.5.3
+
+### Patch Changes
+
+- ed2bb21: Add support for galley.md 0.4 while retaining support for 0.3.
+
 ## 0.5.2
 
 ### Patch Changes
