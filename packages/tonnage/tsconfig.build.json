@@ -1,6 +1,7 @@
 {
 	"extends": "./tsconfig.json",
 	"include": ["src"],
+	"contentMappers": [],
 	"compilerOptions": {
 		"paths": { "tonnage": ["./src/index.ts"] }
 	}
